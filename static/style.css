@@ -1,0 +1,237 @@
+/*CONFIGURACIÓN GENERAL*/
+
+/* Elimina los márgenes y espacios predeterminados */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos generales de la página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    /* Pilares decorativos morados a los lados */
+    position: relative;
+    border-left: 110px solid #7652A5;
+    border-right: 110px solid #7652A5;
+}
+
+
+/* CONTENIDO PRINCIPAL */
+
+/* Centrar el contenido de cada página */
+
+.contenedor-principal {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Títulos principales */
+h1 {
+    color: #7652A5;
+    font-size: 46px;
+    margin-bottom: 18px;
+}
+
+/* Texto descriptivo debajo de los títulos */
+.descripcion {
+    color: #51465D;
+    font-size: 20px;
+    margin-bottom: 38px;
+}
+
+/* Título verde utilizado en el Ejercicio 2 */
+.titulo-verde {
+    color: #8EAF4F;
+}
+
+
+/* BOTONES DEL MENÚ PRINCIPAL */
+
+/* Organiza los botones uno debajo del otro */
+
+.contenedor-botones {
+    width: 100%;
+    max-width: 460px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* Estilo general de los botones */
+
+.boton {
+    display: block;
+    width: 100%;
+    padding: 23px;
+    border-radius: 17px;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Botón morado: Ejercicio 1 */
+.boton-morado {
+    background-color: #7652A5;
+}
+
+/* Botón verde: Ejercicio 2 */
+.boton-verde {
+    background-color: #A8C96A;
+}
+
+/* Efecto al pasar el cursor sobre el botón morado */
+.boton-morado:hover {
+    background-color: #51366F;
+    transform: scale(1.03);
+}
+
+/* Efecto al pasar el cursor sobre el botón verde */
+.boton-verde:hover {
+    background-color: #8EAF4F;
+    transform: scale(1.03);
+}
+
+
+/* FORMULARIOS */
+
+/* Distribución y tamaño general de los formularios */
+.formulario {
+    width: 100%;
+    max-width: 460px;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 12px;
+}
+
+/* Etiquetas de los campos */
+.formulario label {
+    color: #51465D;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Campos de texto y números del Ejercicio 1 */
+.formulario input {
+    padding: 14px;
+    border: 2px solid #A8C96A;
+    border-radius: 10px;
+    font-size: 17px;
+    outline: none;
+    margin-bottom: 10px;
+}
+
+/* El borde del Ejercicio 1 cambia a morado al seleccionar el campo */
+.formulario input:focus {
+    border-color: #7652A5;
+}
+
+/* Estilo general de los botones de envío */
+.formulario button {
+    border: none;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    margin-top: 10px;
+}
+
+
+/* ESTILOS ESPECIALES DEL EJERCICIO 2 */
+
+/* Los campos comienzan con borde morado */
+.formulario-ejercicio2 input {
+    border-color: #7652A5;
+}
+
+/* Al seleccionar un campo, el borde cambia a verde */
+.formulario-ejercicio2 input:focus {
+    border-color: #A8C96A;
+}
+
+
+/* RESULTADOS DE LOS EJERCICIOS */
+
+/* Recuadro donde se muestran los resultados */
+.resultado {
+    width: 100%;
+    max-width: 460px;
+    margin-top: 30px;
+    padding: 25px;
+    background-color: #F0F5E8;
+    border: 2px solid #A8C96A;
+    border-radius: 15px;
+    text-align: left;
+}
+
+/* Título del resultado */
+.resultado h2 {
+    color: #7652A5;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+/* Textos dentro del recuadro */
+.resultado p {
+    color: #51465D;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+/* Destaca el total final de la compra */
+.resultado .total-final {
+    font-size: 21px;
+    font-weight: bold;
+    color: #7652A5;
+    margin-top: 18px;
+}
+
+
+/*7. ENLACES PARA VOLVER AL MENÚ */
+
+/* Enlace general para volver al menú principal */
+.volver {
+    margin-top: 25px;
+    color: #7652A5;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Efecto al pasar el cursor sobre el enlace general */
+.volver:hover {
+    color: #51366F;
+    text-decoration: underline;
+}
+
+/* Enlace verde utilizado en el Ejercicio 2 */
+.volver-verde {
+    color: #8EAF4F;
+}
+
+/* Efecto al pasar el cursor sobre el enlace verde */
+.volver-verde:hover {
+    color: #7652A5;
+}
+
+
+/*  PIE DE PÁGINA */
+
+/* Marca de agua con los datos del estudiante */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #7652A5;
+    font-size: 14px;
+}

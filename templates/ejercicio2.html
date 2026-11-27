@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Ejercicio 2 - Inicio de sesión{% endblock %}
+
+{% block content %}
+
+<main class="contenedor-principal">
+
+    <h1 class="titulo-verde">Inicio de sesión</h1>
+
+    <p class="descripcion">
+        Ingresa tus credenciales para acceder.
+    </p>
+
+    <form action="/ejercicio2" method="POST" class="formulario formulario-ejercicio2">
+
+        <label for="usuario">Nombre de usuario</label>
+        <input type="text" id="usuario" name="usuario" required>
+
+        <label for="contrasena">Contraseña</label>
+        <input type="password" id="contrasena" name="contrasena" required>
+
+        <button type="submit" class="boton boton-verde">
+            Iniciar sesión
+        </button>
+
+    </form>
+
+    {% if mensaje %}
+
+    <div class="resultado">
+
+        <h2>{{ mensaje }}</h2>
+
+    </div>
+
+    {% endif %}
+
+    <a href="/" class="volver volver-verde">
+        Volver al menú principal
+    </a>
+
+</main>
+
+{% endblock %}

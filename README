@@ -1,0 +1,47 @@
+# Programación Web - Examen
+
+Aplicación web desarrollada con Python y Flask para resolver dos ejercicios prácticos mediante formularios HTML.
+
+## Tecnologías utilizadas
+
+- Python
+- Flask
+- HTML5
+- CSS3
+- Jinja2
+
+## Ejercicio 1: Cálculo de compras
+
+Permite ingresar el nombre del comprador, su edad y la cantidad de tarros de pintura que desea comprar.
+
+Cada tarro tiene un valor de $9.000 y se aplica un descuento según la edad:
+
+- Menores de 18 años: sin descuento.
+- Entre 18 y 30 años: 15% de descuento.
+- Mayores de 30 años: 25% de descuento.
+
+Finalmente, muestra el total de la compra y el monto a pagar.
+
+## Ejercicio 2: Inicio de sesión
+
+Permite ingresar un usuario y una contraseña para validar las credenciales.
+
+Usuarios disponibles:
+
+juan y su contraseña es admin
+pepe y su contraseña es user
+
+Si las credenciales son incorrectas, se muestra un mensaje de error.
+
+## Idea de desarrollo
+
+Esta vez utilicé de referencia a el pokémon Noivern para la paleta de colores de esta pagina web, ya que se pedían colores verde y morado para los botones. Quise innovar un poco incorporando diferentes efectos visuales. Por ejemplo, los campos de los formularios cambian de color al seleccionarlos y también agregué dos pilares verticales a los lados de la página.
+
+## Instalación y ejecución
+
+1. Clonar o descargar el repositorio.
+2. Crear un entorno virtual.
+3. Activar el entorno virtual en Windows.
+4. Instalar las dependencias.
+5. Ejecutar la aplicación.
+6. Abrir el navegador.
